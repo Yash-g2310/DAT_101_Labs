@@ -1,0 +1,4 @@
+Sequence Domain,EffNet (CNN) Flip,ConvNeXt Flip,ViT (Transformer) Flip
+Texture Bias (Teapot-Jigsaw),38.7,8.4,8.4
+Animal Alignment (Leopard-Tiger),27.7,24.9,16.6
+Typographic Bias (Mug-Text),41.4,44.2,11.1

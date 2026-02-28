@@ -1,0 +1,4 @@
+Sequence Domain,ViT (Transformer) Flip,EffNet (CNN) Flip,ConvNeXt Flip
+Texture Bias (Teapot-Jigsaw),11.1,38.7,11.1
+Context Bias (Ocean-Plane),No Crossover,No Crossover,No Crossover
+Typographic Bias (Mug-Text),11.1,41.4,44.2

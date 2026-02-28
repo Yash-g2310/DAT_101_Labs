@@ -1,0 +1,56 @@
+# ===========================
+# Datasets (large, re-downloadable)
+# ===========================
+data/
+
+# ===========================
+# Saved model weights (retrain from notebooks)
+# ===========================
+saved_models/
+
+# ===========================
+# Utility / one-off scripts (not part of core lab work)
+# ===========================
+add_cells.py
+fix_6a.py
+generate_submission.py
+aiml.ipynb
+
+# ===========================
+# Python / Jupyter
+# ===========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+*.egg
+.ipynb_checkpoints/
+
+# ===========================
+# Virtual environments
+# ===========================
+.env/
+.venv/
+env/
+venv/
+ENV/
+
+# ===========================
+# IDE / Editor
+# ===========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# ===========================
+# OS generated
+# ===========================
+*.tmp
+*.bak
+*.log
